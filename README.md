@@ -18,6 +18,15 @@ Anyone can prompt an agent. This is the engineering around it: agents build the 
 | **It heals itself** | A failed health check brings the last good version back |
 | **It sees through a disguise** | Commands are taken apart, down to the nested pieces, before they run |
 
+## The whole lifecycle, automated
+
+| | |
+|---|---|
+| **Test** | Test-driven with Playwright, then functional, regression, load, soak and mutation tests |
+| **Secure** | Secret and vulnerability scans, with guards that are fuzzed and attacked |
+| **Release** | Versioned, signed, rolled out in stages, rolled back on a failed health check |
+| **Run** | Incident evidence gathered in one go, and small faults repaired every hour |
+
 ## A pleasure to use
 
 <img src="assets/app-stage.jpg" alt="A chrome robot presents the setup stage: three dark screens, a black pyramid and a start lever" width="100%">
@@ -36,6 +45,6 @@ I also built, and still lead, the shared core under a live platform: messaging, 
 
 ---
 
-Designed and led by **[Matt Maree](https://github.com/Mattnificent310)**. The source is private. **[Ask me for a walkthrough](https://www.linkedin.com/in/matt-maree-63925221a)**.
+Designed and led by **[Matt Maree](https://github.com/Mattnificent310)**. The source is private. **[Ask me for a walkthrough](https://www.linkedin.com/in/matt-maree-71422a64)**.
 
 <sub>Figures as of 23 December 2026.</sub>
